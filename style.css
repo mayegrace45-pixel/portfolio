@@ -1,0 +1,126 @@
+:root {
+    --couleur-principale: #851440;
+    --couleur-foncee: #5B0C2B;
+    --couleur-texte: #16233a;
+    --couleur-fond: #f5f7fa;
+    --couleur-bandeau: #851440;
+ }   
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--couleur-fond);
+color: var(--couleur-texte);
+}
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding-left: 0;
+}
+header {
+    background-color: var(--couleur-bandeau);
+    color: white;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.photo-profil {
+    border-radius: 12px;
+}
+
+.presentation {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.presentation > div {
+    flex: 1 1 280px;
+}
+.tableau-competences {
+    border-collapse: collapse;
+}
+
+.tableau-competences th,
+.tableau-competences td {
+    border: 1px solid #cbd5e1;
+    padding: 10px 16px;
+    text-align: left;
+}
+
+.tableau-competences th {
+    background-color: var(--couleur-bandeau);
+    color: white;
+}
+
+.bouton-projets  {
+    display: inline-block;
+   background-color: var(--couleur-principale);
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+    .projets {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.projet {
+    background-color: white;
+    border: 2px solid #d5e3f0;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.projet .technologies {
+    margin-top: auto;
+}
+
+.vedette {
+    grid-column: span 2;
+}
+
+.bouton-envoi {
+    background-color: var(--couleur-principale);
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+}
+
+.bouton-envoi:hover {
+    background-color: var(--couleur-foncee);
+}
+@media (max-width: 600px) {
+    .presentation {
+        display: block;
+    }
+
+    .presentation img {
+        max-width: 100%;
+        height: auto;
+    }
+        .projets {
+        grid-template-columns: 1fr;
+    }
+
+    .vedette {
+        grid-column: auto;
+    }
+}
+.consentement {
+    margin-top: 20px;
+}

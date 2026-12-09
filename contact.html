@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grace Maye - Contact</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <header>
+    <h1>Contact</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="projets.html">Mes projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h2>Contactez-moi</h2>
+
+        <form action="#" method="get">
+    <label for="nom">Votre nom</label>
+    <input type="text" id="nom" name="nom" required>
+
+    <label for="email">Votre email</label>
+<input type="email" id="email" name="email" required>
+
+        </form>
+
+        <label for="sujet">Sujet</label>
+
+<select id="sujet" name="sujet">
+    <option value="">Choisir un sujet</option>
+    <option value="stage">Proposition de stage</option>
+    <option value="projet">Proposition de projet</option>
+    <option value="autre">Autre</option>
+</select>
+
+<label for="message">Votre message</label>
+<textarea id="message" name="message" required></textarea>
+
+<button type="submit" class="bouton-envoi">Envoyer</button>
+
+
+
+<p>Comment souhaitez-vous être recontacté ?</p>
+
+<input type="radio" id="mail" name="canal" value="mail">
+<label for="mail">Par email</label>
+
+<input type="radio" id="tel" name="canal" value="tel">
+<label for="tel">Par téléphone</label>
+
+<div class="consentement">
+    <input type="checkbox" id="ok" name="ok">
+    <label for="ok">J’accepte d’être recontacté</label>
+</div class="consentement">
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Grace Maye</p>
+</footer>
+    
+</body>
+</html>
