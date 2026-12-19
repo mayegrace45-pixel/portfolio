@@ -1,126 +1,246 @@
 :root {
     --couleur-principale: #851440;
-    --couleur-foncee: #5B0C2B;
+    --couleur-foncee: #5b0c2b;
     --couleur-texte: #16233a;
     --couleur-fond: #f5f7fa;
-    --couleur-bandeau: #851440;
- }   
-body {
-    font-family: Arial, sans-serif;
-    background-color: var(--couleur-fond);
-color: var(--couleur-texte);
-}
-nav ul {
-    display: flex;
-    gap: 20px;
-    list-style: none;
-    padding-left: 0;
-}
-header {
-    background-color: var(--couleur-bandeau);
-    color: white;
-    padding: 20px;
+    --couleur-surface: #ffffff;
+    --couleur-bordure: #cbd5e1;
 }
 
-nav a {
-    color: white;
-    text-decoration: none;
+.sombre {
+    --couleur-texte: #f5f7fa;
+    --couleur-fond: #16233a;
+    --couleur-surface: #22324b;
+    --couleur-bordure: #8998ad;
 }
-main {
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    background-color: var(--couleur-fond);
+    color: var(--couleur-texte);
+}
+
+.bandeau {
+    background-color: var(--couleur-principale);
+    color: white;
+    padding: 16px 24px 24px;
+}
+
+.bandeau h1 {
+    margin: 12px 0 0;
+}
+
+.bandeau h1,
+main h2,
+main h3 {
+    font-weight: 700;
+}
+
+.bandeau .navbar,
+.bandeau .navbar .container-fluid {
+    background-color: transparent;
+}
+
+.bandeau .navbar .container-fluid {
+    padding: 0;
+}
+
+.bandeau .navbar .drawer {
+    background-color: var(--couleur-principale);
+    color: white;
+}
+
+.bandeau .navbar .nav-link {
+    color: white;
+}
+
+.bandeau .nav-link[aria-current="page"],
+.bandeau .nav-link:hover {
+    text-decoration: underline;
+}
+
+.bandeau .btn-sombre {
+    margin-left: auto;
+    border: 1px solid white;
+    border-radius: 8px;
+    background-color: transparent;
+    color: white;
+    padding: 6px 12px;
+}
+
+main,
+footer {
     max-width: 900px;
     margin: 0 auto;
-    padding: 20px;
+    padding: 24px;
 }
-.photo-profil {
-    border-radius: 12px;
+
+main section + section {
+    margin-top: 28px;
 }
 
 .presentation {
     display: flex;
     align-items: center;
-    gap: 24px;
     flex-wrap: wrap;
+    gap: 24px;
 }
 
 .presentation > div {
     flex: 1 1 280px;
 }
+
+.photo-profil {
+    width: 200px;
+    height: 200px;
+    max-width: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center top;
+}
+
 .tableau-competences {
     border-collapse: collapse;
 }
 
 .tableau-competences th,
 .tableau-competences td {
-    border: 1px solid #cbd5e1;
+    border: 1px solid var(--couleur-bordure);
     padding: 10px 16px;
     text-align: left;
 }
 
 .tableau-competences th {
-    background-color: var(--couleur-bandeau);
+    background-color: var(--couleur-principale);
     color: white;
 }
 
-.bouton-projets  {
+.actions,
+.choix-contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.bouton-projets.btn-solid,
+.bouton-envoi.btn-solid {
     display: inline-block;
-   background-color: var(--couleur-principale);
+    background-color: var(--couleur-principale);
     color: white;
+    border: 0;
     padding: 10px 16px;
     border-radius: 8px;
     text-decoration: none;
 }
-    .projets {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 20px;
+
+.bouton-projets.btn-solid:hover,
+.bouton-envoi.btn-solid:hover {
+    background-color: var(--couleur-foncee);
+    color: white;
 }
 
-.projet {
-    background-color: white;
-    border: 2px solid #d5e3f0;
+.liste-projets {
+    row-gap: 16px;
+}
+
+.card.projet {
+    background-color: var(--couleur-surface);
+    color: var(--couleur-texte);
+    border: 2px solid var(--couleur-bordure);
     border-radius: 10px;
+}
+
+.projet .card-body {
     padding: 20px;
-    margin-bottom: 20px;
-    display: flex;
-    flex-direction: column;
 }
 
-.projet .technologies {
-    margin-top: auto;
+.technologies,
+footer p {
+    margin-bottom: 0;
 }
 
-.vedette {
-    grid-column: span 2;
+.formulaire {
+    max-width: 680px;
+}
+
+.coordonnees {
+    row-gap: 16px;
+}
+
+.formulaire .form-control {
+    width: 100%;
+    background-color: var(--couleur-surface);
+    color: var(--couleur-texte);
+    border-color: var(--couleur-bordure);
+}
+
+.formulaire legend {
+    font-size: 1rem;
+    font-weight: 700;
 }
 
 .bouton-envoi {
-    background-color: var(--couleur-principale);
-    color: white;
-    border: none;
-    padding: 10px 24px;
-    border-radius: 8px;
+    align-self: flex-start;
 }
 
-.bouton-envoi:hover {
-    background-color: var(--couleur-foncee);
-}
 @media (max-width: 600px) {
+    .bandeau,
+    main,
+    footer {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
     .presentation {
-        display: block;
+        flex-direction: column;
+        align-items: flex-start;
     }
 
-    .presentation img {
-        max-width: 100%;
-        height: auto;
-    }
-        .projets {
-        grid-template-columns: 1fr;
-    }
-
-    .vedette {
-        grid-column: auto;
+    .presentation > div {
+        flex: auto;
     }
 }
-.consentement {
-    margin-top: 20px;
+.bandeau h1 {
+    text-align: center;
+}
+
+.bandeau .navbar {
+    justify-content: center;
+}
+
+.bandeau .menu-principal {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 24px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.section-accueil {
+    background-color: white;
+    border: 2px solid #d5e3f0;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    text-align: left;
+}
+
+.section-accueil h2 {
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.section-accueil .tableau-competences {
+    width: 100%;
+}
+
+.section-accueil .actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 12px;
 }

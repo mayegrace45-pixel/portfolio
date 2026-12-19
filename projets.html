@@ -3,53 +3,77 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Grace Maye - Projets</title>
+    <title>Mes projets — Grace Maye Kimberley</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-<link rel="stylesheet" href="style.css">
-
 <body>
-<header>
-    <h1>Mes projets</h1>
+    <header class="bandeau">
+        <nav class="navbar" aria-label="Navigation principale">
+    <ul class="navbar-nav menu-principal">
+        <li class="nav-item">
+            <a class="nav-link" href="index.html">Accueil</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="projets.html">Mes projets</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+    </ul>
+</nav>
+        <h1>Mes projets</h1>
+    </header>
 
-    <nav>
-        <ul>
-            <li><a href="index.html">Accueil</a></li>
-            <li><a href="projets.html">Mes projets</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
-</header>
-<main>
-    <section>
-        <h2>Mes réalisations</h2>
-          <article class="projet" id="projet-1">
-            <section class="projets">
-    <article class="projet vedette">
-        
-        <h2>Détection de transactions bancaires suspectes</h2>
-        <p>Je travaille sur un modèle qui vise à repérer des transactions suspectes parmi des milliers de paiements normaux.</p>
-        <p><strong>Technologies utilisées</strong> — Python et C</p>
-    </article>
+    <main>
+        <section>
+            <h2>Mes réalisations</h2>
 
-    <article class="projet">
-        <h2>Création d’un jeu sur Roblox</h2>
-        <p>Je développe un jeu sur la plateforme Roblox.</p>
-        <p><strong>Technologies utilisées</strong> — Roblox Studio et Luau</p>
-    </article>
-</section>
+            <div class="row liste-projets">
+                <div class="col-12">
+                    <article class="card projet">
+                        <div class="card-body">
+                            <h3 class="card-title">Détection de transactions bancaires suspectes</h3>
+                            <p class="card-text">
+                                Je travaille sur un modèle qui vise à repérer des transactions suspectes
+                                parmi des milliers de paiements normaux.
+                            </p>
+                            <p class="technologies"><strong>Technologies utilisées</strong> — Python et C</p>
+                        </div>
+                    </article>
+                </div>
 
-    <h3>Mon portfolio</h3>
-    <p>Création d'un site web personnel permettant
-    de présenter mon parcours, mes compétences
-    et mes projets.</p>
-   </article>
-<p><strong>Technologies utilisées</strong> — Langage C</p>
-<p class="technologies"><strong>Technologies utilisées</strong> — Python et C</p>
-    </section>
+                <div class="col-12">
+                    <article class="card projet">
+                        <div class="card-body">
+                            <h3 class="card-title">Création d’un jeu sur Roblox</h3>
+                            <p class="card-text">Je développe un jeu sur la plateforme Roblox.</p>
+                            <p class="technologies"><strong>Technologies utilisées</strong> — Roblox Studio et Luau</p>
+                        </div>
+                    </article>
+                </div>
 
-</main>
-<footer>
-    <p>© 2026 Grace Maye</p>
-</footer>
+                <div class="col-12">
+                    <article class="card projet" id="projet-1">
+                        <div class="card-body">
+                            <h3 class="card-title">Mon portfolio</h3>
+                            <p class="card-text">
+                                Création d’un site web personnel permettant de présenter mon parcours,
+                                mes compétences et mes projets.
+                            </p>
+                            <p class="technologies"><strong>Technologies utilisées</strong> — HTML, CSS, Bootstrap et JavaScript</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Grace Maye</p>
+    </footer>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
